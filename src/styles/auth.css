@@ -1,0 +1,43 @@
+:root {
+  --auth-bg: #ffffff;
+  --auth-card-bg: #f8fafc;
+  --auth-color: #111827;
+  --auth-accent: #2563eb;
+  --auth-border-radius: 8px;
+  --auth-padding: 16px;
+}
+
+.auth-card {
+  background: var(--auth-card-bg);
+  color: var(--auth-color);
+  border-radius: var(--auth-border-radius);
+  padding: var(--auth-padding);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+  max-width: 420px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.auth-field {
+  display: block;
+  margin-bottom: 12px;
+}
+
+.auth-field input,
+.auth-field select,
+.auth-field textarea {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+}
+
+.auth-button {
+  background: var(--auth-accent);
+  color: white;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
